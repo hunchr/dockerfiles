@@ -11,7 +11,7 @@ Use this Dockerfile for Rails, Bun, and PostgreSQL:
 # check=error=true
 
 # This Dockerfile is for production
-FROM ghcr.io/hunchr/ruby:4.0.9 AS build
+FROM ghcr.io/hunchr/ruby:4.0.10 AS build
 
 COPY package.json bun.lock .
 RUN bun i -p
@@ -30,4 +30,5 @@ COPY --from=build /usr/local /usr/local
 USER 1000:1000
 ```
 
-Size: ~350 MB, Versions: `4.0.3`, `4.0.4`, `4.0.5`, `4.0.6`, `4.0.7`, `4.0.9`
+Size: ~350 MB, Versions:
+`4.0.3`, `4.0.4`, `4.0.5`, `4.0.6`, `4.0.7`, `4.0.9`, `4.0.10`
